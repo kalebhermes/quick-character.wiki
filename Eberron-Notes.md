@@ -1,0 +1,185 @@
+# D&D Weekly Game Notes
+
+# People
+
+* Dash Brananagin - saying with Wakanga O'tamu. 
+* Jobal - The Merchant Prince of Guides
+
+# Stormreach
+
+### House Cannith Embassy 
+Fountain of fresh water here
+
+### The Grand Souk - 6
+Giant Marketplace 
+
+### Red Bazzar - 18
+
+* Thundering Lizard - Tavern in Xen'drik
+* Kaya's House of Repose - Inn
+
+### Hall of Gold - 21
+This is a bank. 
+
+## Good to know
+* A person that doesn't drink 2 gallons of water every day must make a Con save. Heavy or Medium armor makes with disadvantage.
+
+## Info from Volo
+* Watch out for any mist with a blue tinge to it. It spreads a fever that drives people mad.
+* There are giant snapping turtles in Snapping Turtle Bay. One of them is as big as a house. He’s known as King Toba, and his shell has gemstones embedded in it.
+* Xen'Drik was once a playground for a green dragon. Her bones mark the location of a hidden treasure trove. If you travel to Mezro and head east across the Laughing Gorge, then south toward Kir Sabal, you might stumble on the dragon’s bones and earn yourself a place in the history books!
+* The great god Ubtao once guided the people of Chult, be he tired of their constant warring and abandoned them. Since then, Chultans have turned to the worship of other gods, some of which were tricksters and deceivers.
+* The city of Mezro was not destroyed during the event that killed the giant after all. Its ruins are an illusion. I heard a pale-skinned man whisper this to a dinosaur man with a big sword. The dinosaur man smelled like honeysuckle. 
+
+
+Omu - Between the Peaks of Flame and the Valley of Lost Honor. Rasni is here. 
+Rasni - Evil Former Paladin of Ugtau - tried to bring about the end times
+Mezro - City of the Gods 
+Ugtau - Main god of this area for Humans
+
+Artus - Wed to Alisandra - deafened Mezro 100 years ago, left to help during War of 100 Years and promised to returned, when he returned the city was gone. Not convinced that city was destroyed. Friends with Dragonbait. Met at Orolunga and Saja N'baza about finding Merzro and his wife. He has the Ring of Winter. 
+
+Wreck of the Star Goddess - Looks a downed airship hanging in some trees in the top of the jungle canopy. 
+
+Atmaz Kayakla - Grand Canyon of no longer submerged coral reef. 
+
+Dragonbait Feelings
+--
+Brimstone - Confused
+Roses - Sad
+Lemon - Happy
+Baked Bread - Angry 
+Violets - Danger / Afraid
+Honeysuckle - Tenderness / Concern
+Wood Smoke - Devotion
+Tar - Victory / Celebration
+Ham - Nervousness / Worry
+
+# Day 27 
+Lycia dies.
+
+# Day 29
+
+# Day 30
+Morning - 13 Goblins & Goblin Boss
+Evening - Turns out, Waltham is a noble member of the house Wynarn, making him a member of the House ... . Saraficed Salida to resurrect Lycia. That went well. Probably a hag. Maybe possessed? 
+
+# Day 31
+Lycia is loosing permanent HP every morning. Clearly effected by the death curse. 
+Afternoon - Smell Ogre Zombie. Killed that shit.
+
+# Day 32
+Found dead gnome explorer on a spit, overcooked. Goblins? 
+
+# Day 33
+Afternoon - Hacked up some vines! 
+
+# Day 34
+Afternoon - Found a corpse, bering the sigel of House Denith. Legs broken. Sucks to suck. Don't try to take my treasure. 
+Evening - Fought Trex Zombie that threw up more zombies. Fucked them up good.
+XP = None!?!?!?!?!?! 
+
+# Day 35
+Valindra Shadowmantle - Elf? - Aldani Basin inside Heart of Ubtau. Sent by Undiar University to research the Soulmonger. Say's it's in the ruins of Omu. Turns out this bitch is a Lich. What the hell. Disenegrates Miralas, Power Word Kill's Hargo, no save. 
+
+She escapes and we heal, when she leaves the person in the cage wakes up, it's Xanaph Ostren, an Elf that works for Dash Danningon, she was her student. She's a wizard harry.
+
+# Day 36
+Uneventful, travel south to Omu
+
+# Day 37
+Uneventful, travel south to Omu
+
+# Day 38
+Uneventful, travel south to Omu
+
+# Day 39
+Uneventful, travel south to Omu
+
+# Day 40
+Uneventful, travel south to Omu
+
+# Day 41
+Saw some dinosaurs, 7 hadrosaurseseses. Then found another dead explorer. These are the gnawed bones of a humanoid.
+
+# Day 42
+Blew up a three headed flower? 
+
+# Day 43
+Went to the Wreck of the Star Goddess. People crashed and staving, kill Ghouls and Zombie Gorillas. Killed them all. Gave 12 rations to the starving people, they felt better. We helped them build a ladde
+
+# Day 44
+Saw ghouls patrolling with the symbol of Rasni etched in their forehead.
+
+# Day 45
+Uneventful, travel south to Omu
+
+# Day 46
+Afternoon - Attract two Allosaurus - Mirialas Kills hard
+
+# Day 47
+Uneventful, travel south to Omu. Arrived at Omu. Spooky. Lycia betrayed us, turns out it was the guide's soul in that gem, and it was possessing Lycia's body. Jumped by a group of Yuan-ti. Killed them all. 
+
+# Day 48
+Inside the gatehouse. Graffiti 
+* "Fear the fangs of Ras Nsi!"
+* "Erik, I've gone in search of the nine shrines. V."
+* "The puzzle cubes are the key."
+* "Beware the frog monster!"
+* "Who is Unkh?"
+* "All hail the King of Feathers!"
+* "The snakes are not what they seem."
+* "Kubazan = bravery. Shagambi = wisdom. Moa = ?"
+
+```
+Long ago, the god Ubtao hardened his heart and vowed to weep for the people of Omu no longer. The rains stopped, the jungle withered and died, and death swept through Omu.
+
+One morning, a wise zorbo emerged from her hollow tree and spoke to the dying Omuans. To convince Ubtao of their worth, she decided to cook him a stew made from all their good qualities. Catching such virtues wouldn't be easy, so she asked a wily almiraj to help her. The almiraj snuck recklessness in the pot, which she saw as a virtue, and Ubtao spat out the stew when he tasted it. From that day on, Obo'laka the zorbo and I'jin the almiraj became terrible enemies.
+
+At noon, a brave kamadan hopped down from her rock. She saw the evil in the Omuans' hearts and decided to lance it like a troublesome boil. The kamadan fashioned a holy spear, but she left it by the riverbank and a crafty grung stole it. In her rage, Shagambi the kamadan forgot all about the Omuans and chased Nangnang the grung forever across the sky.
+
+When evening came, a wily eblis stepped from his reed hut. He didn't like the Omuans, but without them he'd have no one to play his tricks on. The eblis sent a marsh frog to reason with Ubtao, but the frog was angry and decided to wrestle the god instead. This amused Ubtao, so he gave the frog tentacles to make it stronger. When Kubazan the froghemoth returned to Papazotl the eblis, he chased Papazotl into the swamp with his new tentacles.
+
+That night, a su-monster broke into Ubtao's palace and stole a pail of water for the Omuans. When the god came running to find it, the su-monster hid the pail in a jaculi's burrow. Ubtao asked the jungle animals where his water was hidden, and Moa the jaculi was too honest to lie. When Wongo the su-monster found out how Moa had betrayed him, he vowed to catch the jaculi and eat him up.
+
+All the while, Unkh the flail snail lived deep under the earth. The noise of the other animals fighting made her slither up to the surface, and when day dawned over her shell, the light blinded Ubtao and made his eyes water. Life returned to Omu, and the people built shrines to honor the animals who'd saved them.
+```
+
+Morning - Found Orvex Ocrammas - King's Dark Lantern. Seren's people we're attacked by Ras Ni's followers. Old camp of the Yellow Banner adventurers found at 9. Note with this text. 
+
+```
+Rue,
+
+Devlin has a lead on the Eye of Zaltec! The old goat found an obelisk in the north that marks the entrance to the Tomb of the Nine Gods. The Eye must be within, but the door is magically locked. We think the secret to opening it lies in the holy shrines.
+
+We're headed into the ruins to check them out: Gods willing, we'll be back tonight. Ras Nsi's serpent people are on the prowl, so be careful. If you get into trouble, sound the swan horn twice and we'll come running.
+
+For the Yellow Banner,
+Lord Brixton
+```
+
+Afternoon - Attacked by Bag of Nails, a tabaxi that sucked. Completed **Shrine of Unkh**. Flail Snail.
+
+Evening - **Moa's Shrine** knocked out. At 6. Long rest in a safe hut. Hargo has this dream...
+
+```A city of magnificent, whitewashed buildings stretches out before you. Sunlight sparkles off of glass domes and windows, yet all is not well. Black smoke coils from fires across the city, corpses litter the streets, and wraiths circle the rooftops like vultures. A sphere of utter darkness grows out from the heart of the city, blotting out the light as it expands toward you. You turn away, and when you look back, the darkness is gone. The city is a half-flooded, overgrown ruin.  In the dream, the character is standing in the city during its fall and sees a skeletal figure walking alone through the dead streets. He wears tattered robes and holds a skull-tipped staff, and his sunken eyes contain points of dead light.```
+
+# Day 49
+9:30am - Thousands of bats swirl above a great ruin. Behind a 15-foot-high circular wall, you see crumbling arcades, vine-choked statues, empty plazas, and buildings overgrown with banyan roots. Streets that aren't flooded are choked with rubble.
+
+Ganked by three Yuan-ti, killed them bitched. 1000xp. 
+
+About Yuan-ti
+`
+Ye cannot goad one of the serpent folk into hatred or fear, or evoke in it love or friendship. They may feigh such things to cozen ye, but within they are always coldly, calmly calculating.
+`
+
+Walked down some steps into 'dungeon'. Found a group of Yuan-ti Broodguard standing around a underground river. There are row boats on the shore. 
+
+Dendar the Night Serpent?? Ras Ni's headquarters?  
+
+Found 16 slaves in a back cavern. That's weird. Let's free them? Continued through into a room after the slave cave and Miralas started to get constricted by a giant snake.  Like a ton of dudes came in and fucked on us. We fucked on them. 
+
+Found a room with a giant pool of blood and a Yuan-ti casting spells. There were a few basilisks. We killed them all. Dragonbait and Artus went off on their own and Dragonbait fell. Skarsnik cast Spare the Dying on him and Orvex who had also fallen.
+
+After finishing our fights we earned 13,600 xp and it's 10am. 
