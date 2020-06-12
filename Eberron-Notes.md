@@ -169,7 +169,7 @@ Evening - **Moa's Shrine** knocked out. At 6. Long rest in a safe hut. Hargo has
 
 Ganked by three Yuan-ti, killed them bitched. 1000xp. 
 
-About Yuan-ti
+About Yuan-ti  
 `
 Ye cannot goad one of the serpent folk into hatred or fear, or evoke in it love or friendship. They may feigh such things to cozen ye, but within they are always coldly, calmly calculating.
 `
@@ -183,3 +183,7 @@ Found 16 slaves in a back cavern. That's weird. Let's free them? Continued throu
 Found a room with a giant pool of blood and a Yuan-ti casting spells. There were a few basilisks. We killed them all. Dragonbait and Artus went off on their own and Dragonbait fell. Skarsnik cast Spare the Dying on him and Orvex who had also fallen.
 
 After finishing our fights we earned 13,600 xp and it's 10am. 
+
+Hargo agrees to a challenge with Seklock. Ras Ni comes out and a giant group of Yuan-ti celebrate in blood. During that fight, Wultram rages and breaks his chains, causing the rest of the Yuan-ti to start fighting the party. 
+
+Mirilas and Wultram were captured. Orvex has died. Dragonbait is done. The group climbed into a Rope Trick to take a short rest and recoup. They climbed back down to fight more. It's 11am. 
