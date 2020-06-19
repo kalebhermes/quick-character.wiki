@@ -187,3 +187,23 @@ After finishing our fights we earned 13,600 xp and it's 10am.
 Hargo agrees to a challenge with Seklock. Ras Ni comes out and a giant group of Yuan-ti celebrate in blood. During that fight, Wultram rages and breaks his chains, causing the rest of the Yuan-ti to start fighting the party. 
 
 Mirilas and Wultram were captured. Orvex has died. Dragonbait is done. The group climbed into a Rope Trick to take a short rest and recoup. They climbed back down to fight more. It's 11am. 
+
+Lomar Dral - King's Dark Lantern. Captured by Salida. Rescued with Wultram. 
+
+The chest is unlocked and contains 200 gp, a black leather quiver embroidered with a quartz-studded star map (75 gp), and a ceremonial dagger in a gold scabbard embossed with a scene of stampeding jungle animals (25 gp).
+
+Hargo looks into a swirling pool of sludge, and loses the ability to speak for 10 hours. 
+
+Short rest and it's Noon. Hargo has 9 hours remaining on madness. 
+
+Ras Nsi's lair contains treasures from distant lands. The collection includes a Sembian wine flask (50 gp), a bejeweled Amnian doublet with matching money pouch (75 gp), a fine Cormyrean cloak (100 gp), a gilded Moonshae harp (250 gp), and three large cushions covered in Turami silk (25 gp each). Hidden under one of the cushions is Ras Nsi's leather-bound spellbook, which contains all the spells he has prepared. In addition, his hoard contains thirty 50 gp gemstones in a clay urn, 150 pp in an unlocked wooden chest, 350 gp and 900 sp scattered on the floor, and a froghemoth statuette made of painted wood with three amethyst gemstones for eyes (100 gp each).
+
+Nangnang's Puzzle Cube
+
+Obelisk marks entrance to Tomb of 9 Gods
+
+It's 12:30
+
+Characters who loot these chambers gain the following treasures: a white gold tiara made from two intertwined vipers with topaz eyes (750 gp), a jade trinket box shaped like a flytrap with curling golden leaves (250 gp), and two golden cobra candlesticks (75 gp each)
+
+It's 1PM. 
