@@ -198,6 +198,8 @@ Short rest and it's Noon. Hargo has 9 hours remaining on madness.
 
 Ras Nsi's lair contains treasures from distant lands. The collection includes a Sembian wine flask (50 gp), a bejeweled Amnian doublet with matching money pouch (75 gp), a fine Cormyrean cloak (100 gp), a gilded Moonshae harp (250 gp), and three large cushions covered in Turami silk (25 gp each). Hidden under one of the cushions is Ras Nsi's leather-bound spellbook, which contains all the spells he has prepared. In addition, his hoard contains thirty 50 gp gemstones in a clay urn, 150 pp in an unlocked wooden chest, 350 gp and 900 sp scattered on the floor, and a froghemoth statuette made of painted wood with three amethyst gemstones for eyes (100 gp each).
 
+Ras Nis spells - Expeditious Retreat (1), False Life (1), Magic Missile (1), Shield (1), Blindness / Deafness (2), Hold Person (2), Misty Step (2), Animate Dead (3), Counterspell (3), Fireball (3), Blight (4), Polymorph (4), Contact other plane (5), Geas (5), Create Undead (6)
+
 Nangnang's Puzzle Cube
 
 Obelisk marks entrance to Tomb of 9 Gods
@@ -207,3 +209,58 @@ It's 12:30
 Characters who loot these chambers gain the following treasures: a white gold tiara made from two intertwined vipers with topaz eyes (750 gp), a jade trinket box shaped like a flytrap with curling golden leaves (250 gp), and two golden cobra candlesticks (75 gp each)
 
 It's 1PM. 
+
+Got second sending stone for walkie talking each other. 
+
+Ras Ni was slain by Artus with his dagger. His dagger is magical, but we don't know how magical. The pommel of said dagger has a blue gem. 
+
+We came out of the dungeon and rested in a tiny hut spell for that good long rest goodness. 
+
+It's 9PM. 
+
+Looked around for 27 minutes in the center of Omu and found Jade Ring and Silver Inlaid Wooden Statue of a Jakuli worth 25gp each.
+
+Grung Temple - Monoliths adorned with prancing, frog-like figures rise from the swamp. Beyond, a ruined edifice shaped like an arrowhead squats in the muddy water. Bushes and trees grow from its roof. At the pointed front of the building, steps ascend to a stone door caked in slime. 
+
+Killed 15 grung - 1/4 CR - 50xp 
+Killed 4 elite grung - 2 CR - 450
+Dinosaur - 50xp
+Red Skinned Grung - 200xp
+Chief Yorb - 450
+
+Skarznik sent his homunculus inside the temple through a little grung sized door. 
+Torches shed light over rooms filled of treasure: chests heaped with coins, polished amphorae, strings of pearls, and ornate pieces of armor. Set into the floor in front of another double door is a mosaic depicting a frog-like humanoid beating a leopard that has snakes emerging from its shoulders. Cuneiform inscriptions are woven above and below the combatants.
+
+Turns out, we already had that shit, we're just dumb. 
+
+11PM - rested for 8 hours
+
+# Day 50
+
+7AM - woke up
+7:30 - walked north to A SHRINE
+Crocodiles wallow in this muddy lake bed, from which rises a walled ruin. Two columns flank the entrance, carved with images of a long-legged bird with a needle-like beak. At the building's front, slimy steps ascend to an entry arch.
+
+Killed 4 Crocs x 100xp
+Killed 1 giant croc for 1800
+
+Moss clings to the stonework throughout this hall. The mosaic floor depicts a tall bird using its long, pointy beak to pin a monstrous frog-like creature with tentacles sprouting from its shoulders. Set into the far wall is a set of heavy stone doors.
+
+Papazotl teaches us to bow before no one
+
+An empty pedestal stands in the middle of this chamber. Six statues face it from alcoves on the walls. They depict bare-chested humans with the heads of different animals. From left to right, the heads resemble those of a lizard, a jaguar, a lobster, a toucan, a bat, and a frog.
+
+Comes with sunshine
+Leaves with night
+Hides in darkness
+Does not bite
+Always joined to its caster
+Never strays from its master
+
+Cover eyes to solve the squares puzzle
+
+Got that **Papazotl's Shrine**. Eblis bird.
+
+4550xp -> 1013xp
+
+It's 8:30AM.
