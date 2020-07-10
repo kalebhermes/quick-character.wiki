@@ -264,3 +264,61 @@ Got that **Papazotl's Shrine**. Eblis bird.
 4550xp -> 1013xp
 
 It's 8:30AM.
+
+Walked west to 12 over the course of 5 minutes. Arrived at a new shrine. 
+
+```Carvings of monkeys hanging by their tails decorate two cracked obelisks that stand before a shrine enclosed by broken walls. Past the obelisks is a courtyard filled with horsetails and arum lilies. Five archways open into darkness at the base of the ruin. Mounted above the central arch is a stone plaque bearing a cuneiform inscription.```
+
+```That night, a su-monster broke into Ubtao's palace and stole a pail of water for the Omuans. When the god came running to find it, the su-monster hid the pail in a jaculi's burrow. Ubtao asked the jungle animals where his water was hidden, and Moa the jaculi was too honest to lie. When Wongo the su-monster found out how Moa had betrayed him, he vowed to catch the jaculi and eat him up.```
+
+Better to be Wongo's friend than his enemy - above the central arch
+Wongo's friend knows where to pour the water
+
+Counterclockwise from left to right - Lion, Boar, Zebra, Vulture
+
+Lion - ray of blue light falls onto the right hand of the monkey statue
+Boar - ray of blue light falls onto the right foot of the monkey status
+Zebra - ray of blue light falls onto the left foot of the monkey statue
+Vulture - ray of blue light falls into the left hand of the statue
+
+Lion - I ate one of the boars friend - has no friends - was not eaten
+Boar - The vulture is lucky to be alive
+Zebra - My friend starved to death - Not the lions friend
+Vulture - One of the other's has no friends - was not eaten
+
+It was the Vulture! The Zebra was eaten, and the boar starved to death, and the Lion has no friends. 
+
+Su-Monsters appear! Gang attack.
+
+4x su-monster = 800xp
+
+It's 9:05 AM. Traveled south to 10 over 20 minutes. It's 9:25.
+
+One morning, a wise zorbo emerged from her hollow tree and spoke to the dying Omuans. To convince Ubtao of their worth, she decided to cook him a stew made from all their good qualities. Catching such virtues wouldn't be easy, so she asked a wily almiraj to help her. The almiraj snuck recklessness in the pot, which she saw as a virtue, and Ubtao spat out the stew when he tasted it. From that day on, Obo'laka the zorbo and I'jin the almiraj became terrible enemies.
+
+I'jin teaches us to take the path least expected
+
+Did a nice step puzzle and maze and got the I'jin cube then it's 9:40.
+
+Walked south to 4 over 25 minutes. It's 10:05 AM.
+
+A ruined shrine stands at the heart of this walled compound. Tall monoliths flank the entrance, decorated with images of a jaguar with six snakes sprouting from its shoulders. A stone door is set into the shrine beyond.
+
+At noon, a brave kamadan hopped down from her rock. She saw the evil in the Omuans' hearts and decided to lance it like a troublesome boil. The kamadan fashioned a holy spear, but she left it by the riverbank and a crafty grung stole it. In her rage, Shagambi the kamadan forgot all about the Omuans and chased Nangnang the grung forever across the sky.
+
+Killed two kamadan, found a little of 6 cubs. 
+
+Shagambi teaches us to fight evil with honor
+
+Killed some clay bitches, took their spears, put them in the statues and got Shagambi's cube. 
+
+10:15AM. Short rest, it's 11:15. Looked in a building for 30 minutes. Walked east and was ambushed by The King of Feathers. Killed him. Seran's Wizards baited him, then rezed him, to try and kill us. We killed them for some good XP goodness. It's now 12PM.
+
+800xp for things 
+3900 for king of feather
+1000 zombie feathers
+2300 * 4 for the wizards 
+17900 xp total 
+4475 per person
+
+Long Rest in the Hut. It's 8PM. Walked north to 14 "The Obelisk". It's 8:35 PM
